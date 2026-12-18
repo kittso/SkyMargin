@@ -1,20 +1,40 @@
 ![SkyMargin for Hypixel SkyBlock — Bazaar and Auction House tracker](docs/skymargin.png)
 
 <p align="center">
+  <a href="https://github.com/kittso/SkyMargin/releases/latest"><img src="https://img.shields.io/github/v/release/kittso/SkyMargin?label=release&amp;labelColor=142338&amp;color=60f4c6" alt="Latest SkyMargin release"></a>
+  <a href="https://github.com/kittso/SkyMargin/releases"><img src="https://img.shields.io/github/downloads/kittso/SkyMargin/total?label=asset%20downloads&amp;labelColor=142338&amp;color=9ad0ff" alt="Total downloads of all release assets"></a>
+  <a href="https://github.com/kittso/SkyMargin/stargazers"><img src="https://img.shields.io/github/stars/kittso/SkyMargin?style=flat&amp;label=stars&amp;labelColor=142338&amp;color=ffda72" alt="GitHub stars"></a>
+</p>
+
+<p align="center">
   <a href="https://github.com/kittso/SkyMargin/releases/download/v1.5.0/skymargin-1.5.0-mc26.2.jar"><img src="docs/download.png" width="204" height="42" alt="Download SkyMargin 1.5.0 JAR"></a>
 </p>
 <p align="center">
-  <strong>v1.5.0</strong> &nbsp; · &nbsp; Minecraft Java 26.2 &nbsp; · &nbsp; Fabric &nbsp; · &nbsp; Client only<br>
+  Minecraft Java 26.2 &nbsp; · &nbsp; Fabric &nbsp; · &nbsp; Client only<br>
   <a href="#install">Install</a> &nbsp; · &nbsp; <a href="README.zh-HK.md">繁體中文（廣東話）</a> &nbsp; · &nbsp; <a href="https://github.com/kittso/SkyMargin/releases/latest">Releases &amp; checksums</a> &nbsp; · &nbsp; <a href="https://github.com/kittso/SkyMargin/issues">Report an issue</a>
 </p>
 
-**How much would you keep if a flip sold? What if you had to sell right now?** SkyMargin puts both numbers beside the same item. Press **J** in Hypixel SkyBlock to compare Bazaar spreads, Auction House sales and price history without leaving the game.
+**Would you risk 2.81M coins on six Figstones?** SkyMargin shows what you could earn if both orders fill and what you could lose if you sell immediately. Press **J** in Hypixel SkyBlock to compare Bazaar flips, Auction House sales and price history.
+
+[![Watch the 24-second SkyMargin demo. The same Figstone flip could gain 482,337 coins or lose 35,099. Also shows price history and Fishing Festival drops.](docs/skymargin-demo.gif)](docs/demo.md)
+
+<details>
+<summary><strong>▶ Watch here · 24 seconds</strong></summary>
+
+https://github.com/user-attachments/assets/d8a26574-ee5e-4ae9-98ad-51902a52c529
+
+</details>
 
 **No API key required. You make every trade yourself.** SkyMargin reads public market data. It never clicks Bazaar menus, enters prices, or sends trading commands.
+
+<details>
+<summary>See the full Bazaar screenshot and the math behind the demo</summary>
 
 ![Bazaar results sorted by estimated coins per hour, with a six-item Figstone trade selected](docs/bazaar-en.png)
 
 The **Figstone** trade shown here required about **2.81M** coins for six units. The estimated profit was **482,337** coins if both orders filled. Selling straight back into the visible bids would have lost **35,099** coins. Check **Exit now** before trusting a large spread.
+
+</details>
 
 ## Install
 
@@ -77,6 +97,17 @@ The mod starts requesting data when you open its screens. Background refresh is 
 - `config/skymargin-history/` caches market history. Close the game before clearing it.
 - Empty results can mean quotes are stale, a provider is unavailable, or your budget and filters exclude every item. Check the status bar and allow time for the first auction scan.
 - To uninstall, close Minecraft and remove the SkyMargin JAR. Your settings and ledger are separate files.
+
+</details>
+
+## Support SkyMargin
+
+If SkyMargin helped you spot a risky flip, click **⭐ Star** at the top of this page. If a number looks wrong, [report the item and the time you checked it](https://github.com/kittso/SkyMargin/issues).
+
+<details>
+<summary>GitHub star history</summary>
+
+[![GitHub stars over time for SkyMargin](https://api.star-history.com/svg?repos=kittso/SkyMargin&type=Date)](https://www.star-history.com/#kittso/SkyMargin&Date)
 
 </details>
 

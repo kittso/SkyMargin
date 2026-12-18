@@ -2,7 +2,30 @@
 
 # SkyMargin 1.5.0 廣東話指南
 
-**[下載 JAR](https://github.com/kittso/SkyMargin/releases/download/v1.5.0/skymargin-1.5.0-mc26.2.jar)** · [安裝步驟同分享包](https://github.com/kittso/SkyMargin/releases/latest) · [English](README.md) · [回報問題](https://github.com/kittso/SkyMargin/issues)
+<p align="center">
+  <a href="https://github.com/kittso/SkyMargin/releases/latest"><img src="https://img.shields.io/github/v/release/kittso/SkyMargin?label=release&amp;labelColor=142338&amp;color=60f4c6" alt="SkyMargin 最新版本"></a>
+  <a href="https://github.com/kittso/SkyMargin/releases"><img src="https://img.shields.io/github/downloads/kittso/SkyMargin/total?label=asset%20downloads&amp;labelColor=142338&amp;color=9ad0ff" alt="所有發佈檔案嘅下載總次數"></a>
+  <a href="https://github.com/kittso/SkyMargin/stargazers"><img src="https://img.shields.io/github/stars/kittso/SkyMargin?style=flat&amp;label=stars&amp;labelColor=142338&amp;color=ffda72" alt="GitHub 星數"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/kittso/SkyMargin/releases/download/v1.5.0/skymargin-1.5.0-mc26.2.jar"><img src="docs/download.png" width="204" height="42" alt="下載 SkyMargin 1.5.0 JAR"></a>
+</p>
+<p align="center">
+  Minecraft Java 26.2 &nbsp; · &nbsp; Fabric &nbsp; · &nbsp; 客戶端模組<br>
+  <a href="https://github.com/kittso/SkyMargin/releases/latest">安裝步驟同分享包</a> &nbsp; · &nbsp; <a href="README.md">English</a> &nbsp; · &nbsp; <a href="https://github.com/kittso/SkyMargin/issues">回報問題</a>
+</p>
+
+**你會唔會用 281 萬買 6 粒 Figstone？** 片中嘅報價，買單同賣單都成交就估計賺 **482,337**，買完即刻賣就會蝕 **35,099**。撳 **J** 開 SkyMargin，落單前睇清楚兩個數。
+
+[![睇 24 秒示範，對比掛單同即賣嘅損益，再睇七日價格走勢同釣魚節掉落物品](docs/skymargin-demo.gif)](docs/demo.md)
+
+<details>
+<summary><strong>▶ 喺呢度睇 24 秒示範（英文旁白同字幕）</strong></summary>
+
+https://github.com/user-attachments/assets/d8a26574-ee5e-4ae9-98ad-51902a52c529
+
+</details>
 
 **1.5.0 所有買賣由你手動完成。** 更新前先退出遊戲，將舊版 SkyMargin JAR 移出 `mods`，再放入新檔。理財頁嘅「記買入」只會記低已完成嘅交易，唔會開啟 Bazaar 或者動用遊戲幣。你原有嘅設定同帳簿可以繼續用。
 
@@ -255,3 +278,14 @@ python3 tools/build.py preview capital
 JAR 同 SHA-256 檔案輸出喺 `build/libs/`。離線測試會故意模擬損壞設定、HTTP 429 同斷線，預期會見到相關警告。另可用 `python3 tools/build.py live` 查一次真實 Bazaar，加入 `ah` 參數會順序讀取全套拍賣頁。`python3 tools/build.py live history week` 驗證兩個歷史來源、日結同 24h / 7d 升幅。`python3 tools/build.py live calendar` 會查市長、公告、限時發售同最近活動嘅歷史價。要用獨立 Demo 測試完整畫面，可執行 `python3 tools/smoke.py pack world auctions research calendar portfolio`。測試程式同模擬資料只會用於測試。
 
 離線圖鑑資料喺 `src/main/resources/skymargin/guide.json`，一般編譯唔需要下載 NEU。更新資料嘅匯入程式喺 `tools/catalog.py`，輸入格式同指定版本寫喺檔案開頭。原始資料授權見 `src/main/resources/META-INF/licenses/neu-repo.txt`。
+
+## 支持 SkyMargin
+
+如果 SkyMargin 幫你避過一單會蝕錢嘅買賣，可以去 [GitHub 專案首頁](https://github.com/kittso/SkyMargin) 撳 **⭐ Star**。見到估算有出入，歡迎[話我知物品名同查價時間](https://github.com/kittso/SkyMargin/issues)。
+
+<details>
+<summary>GitHub 星數走勢</summary>
+
+[![SkyMargin 嘅 GitHub 星數走勢](https://api.star-history.com/svg?repos=kittso/SkyMargin&type=Date)](https://www.star-history.com/#kittso/SkyMargin&Date)
+
+</details>
