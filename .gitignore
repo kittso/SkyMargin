@@ -1,0 +1,25 @@
+# Keep local profiles, release archives and unrelated projects out of this repository.
+/*
+!/.gitignore
+!/README.md
+!/README.zh-HK.md
+!/docs/
+!/src/
+!/tools/
+!/vendor/
+!/.github/
+!/THIRD_PARTY.md
+!/CONTRIBUTING.md
+!/LICENSE
+
+*.class
+*.log
+.DS_Store
+__pycache__/
+*.pyc
+.env*
+*.pem
+*.key
+*.p12
+*.jar
+!/vendor/zstd-jni-1.6.0-2.jar

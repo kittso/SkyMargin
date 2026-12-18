@@ -1,0 +1,35 @@
+SkyMargin 1.5.0  |  Minecraft Java 26.2  |  Fabric
+https://github.com/kittso/SkyMargin
+
+QUICK START
+
+1. Close Minecraft. Use a Minecraft Java 26.2 profile with Fabric Loader
+   0.19.5 or newer and Java 25.
+2. Install Fabric API for Minecraft 26.2, version 0.161.0 or newer.
+   https://modrinth.com/mod/fabric-api
+3. Extract this ZIP. Move older SkyMargin JARs out of the profile's mods
+   folder. Copy the following file into mods and keep just one copy.
+
+   skymargin-1.5.0-mc26.2.jar
+
+4. Launch the game, enter a world and press J or type /skymargin.
+   Switch between English and Traditional Chinese at the top right.
+
+SkyMargin needs no API key. All trades are manual. The Log buy button
+records a completed purchase in your local journal. It cannot place orders.
+Market quotes may change and estimates do not guarantee a profit.
+
+快速安裝
+
+1. 退出 Minecraft。選用 Minecraft Java 26.2 嘅 Fabric 設定檔。
+   需要 Fabric Loader 0.19.5 或以上、Java 25。
+2. 安裝適用於 26.2 嘅 Fabric API 0.161.0 或以上版本。
+3. 解壓縮，先移走 mods 資料夾入面嘅舊版 SkyMargin，再放入上面列出嘅 JAR。
+4. 入世界後按 J 或輸入 /skymargin，右上角可以切換「繁」同「EN」。
+
+唔需要 API key。所有買賣由你自己操作。「記買入」只會將已完成嘅交易記入
+本機帳簿。報價有可能延遲，預計回報唔保證成交或賺錢。
+
+SkyMargin is an unofficial Minecraft mod. Hypixel, Mojang and Microsoft
+have no affiliation with this project and have not endorsed it.
+https://support.hypixel.net/hc/en-us/articles/6472550754962-Hypixel-Allowed-Modifications
